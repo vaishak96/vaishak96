@@ -9,7 +9,7 @@ I build data pipelines that feed AI systems: agentic and cache-augmented RAG on 
 | Project | What it does |
 | --- | --- |
 | [**trine**](https://vaishak96.github.io/trine/) | A local-first personal agent for health, wealth and skills. Logs sleep, spending and practice in one SQLite file, finds the links in plain Python, and nudges one small next step. |
-| [**pagetriage**](https://github.com/vaishak96/pagetriage) | Per-page PDF triage: tells born-digital pages from scans and broken text layers before you pick an extraction path. |
+| [**pagetriage**](https://vaishak96.github.io/pagetriage/) | Per-page PDF triage: tells born-digital pages from scans and broken text layers before you pick an extraction path. |
 
 ## Contributing
 
