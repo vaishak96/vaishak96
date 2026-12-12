@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Vaishak D A. Data engineer at USC Viterbi. Pipelines by day, open source by night.">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#1b3a57"/></linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.62" r="0.5"><stop offset="0" stop-color="#ffb86b" stop-opacity=".35"/><stop offset="1" stop-color="#ffb86b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#sky)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <path d="M0 300 L210 170 L330 240 L520 110 L700 250 L860 150 L1010 230 L1200 140 L1200 300 Z" fill="#0a1420" opacity=".55"/>
+  <g transform="translate(70 92)">
+    <circle cx="50" cy="30" r="15" fill="#ffb86b"/>
+    <path d="M10 20 50 88 90 10" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="200" y="150" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="70" fill="#fff">Vaishak</text>
+  <text x="472" y="128" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="6" fill="#c9d4e0">D·A</text>
+  <text x="202" y="196" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#e6edf3">Data engineer @ USC Viterbi</text>
+  <text x="202" y="232" font-family="Menlo, Consolas, monospace" font-size="18" fill="#ffb86b">pipelines by day · open source by night</text>
+</svg>

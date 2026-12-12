@@ -1,27 +1,69 @@
-# Hi, I'm Vaishak D A
+<p align="center">
+  <a href="https://vaishak96.github.io"><img src="banner.svg" alt="Vaishak D A. Data engineer at USC Viterbi. Pipelines by day, open source by night." width="100%"></a>
+</p>
 
-**Data engineer at USC Viterbi. Pipelines by day, open source by night.**
+<p align="center">
+  <a href="https://vaishak96.github.io"><img src="https://img.shields.io/badge/Website-vaishak96.github.io-111?style=flat-square&logo=githubpages&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/vaishak-d-av/"><img src="https://img.shields.io/badge/LinkedIn-vaishak--d--av-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://medium.com/@vaishakda9000"><img src="https://img.shields.io/badge/Medium-7_articles-000?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
+</p>
 
-🌐 **[vaishak96.github.io](https://vaishak96.github.io)**: my site, with projects, writing and experience.
+I build the data pipelines that feed AI systems: agentic and cache-augmented RAG on Kafka, Flink, Spark and Airflow. After hours I build small, well-tested open-source tools for **documents** and **personal agents**.
 
-I build data pipelines that feed AI systems: agentic and cache-augmented RAG on Kafka, Flink, Spark and Airflow. After hours I build small, well-tested open-source tools.
+### 🛠️ Projects
 
-## Building
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://vaishak96.github.io/trine/">trine</a></h4>
+      A local-first personal agent for <b>health, wealth and skills</b>. Logs live in one SQLite file on your device; patterns are computed in plain Python and a local LLM writes one small next step.
+      <br><br>
+      <a href="https://vaishak96.github.io/trine/">Landing page</a> · <a href="https://github.com/vaishak96/trine">Code</a>
+      <br><sub>Python · Ollama · local web dashboard</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://vaishak96.github.io/pagetriage/">pagetriage</a></h4>
+      <b>Per-page PDF triage.</b> Says whether each page is real text, a scan, a mix or a junk text layer, and which extractor to use, before you pay for OCR.
+      <br><br>
+      <a href="https://vaishak96.github.io/pagetriage/">Landing page</a> · <a href="https://github.com/vaishak96/pagetriage">Code</a>
+      <br><sub>Python · PDFium · no ML, CPU only</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://vaishak96.github.io/unglyph/">unglyph</a></h4>
+      Turns garbage text from <b>legacy-font Indian PDFs</b> back into real Unicode: Kannada (Nudi, Baraha), Hindi (Kruti Dev 010), Tamil (Bamini).
+      <br><br>
+      <a href="https://vaishak96.github.io/unglyph/">Landing page</a> · <a href="https://github.com/vaishak96/unglyph">Code</a>
+      <br><sub>Python · Indic scripts · Unicode</sub>
+    </td>
+  </tr>
+</table>
 
-| Project | What it does |
-| --- | --- |
-| [**trine**](https://vaishak96.github.io/trine/) | A local-first personal agent for health, wealth and skills. Logs sleep, spending and practice in one SQLite file, finds the links in plain Python, and nudges one small next step. |
-| [**pagetriage**](https://vaishak96.github.io/pagetriage/) | Per-page PDF triage: tells born-digital pages from scans and broken text layers before you pick an extraction path. |
-| [**unglyph**](https://vaishak96.github.io/unglyph/) | Turns garbage text from legacy-font Indian PDFs back into real Unicode: Kannada (Nudi, Baraha), Hindi (Kruti Dev 010), Tamil (Bamini). Converts only the runs set in a legacy font. |
+### 🤝 Open-source contributions
 
-## Contributing
+| Project | Pull request | Status |
+| --- | --- | --- |
+| [sanscript.js](https://github.com/indic-transliteration/sanscript.js) | [#89](https://github.com/indic-transliteration/sanscript.js/pull/89) | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/89?style=flat-square&label=) |
+| [sanscript.js](https://github.com/indic-transliteration/sanscript.js) | [#90](https://github.com/indic-transliteration/sanscript.js/pull/90) | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/90?style=flat-square&label=) |
+| [sanscript.js](https://github.com/indic-transliteration/sanscript.js) | [#91](https://github.com/indic-transliteration/sanscript.js/pull/91) | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/91?style=flat-square&label=) |
+| [indic_transliteration_py](https://github.com/indic-transliteration/indic_transliteration_py) | [#95](https://github.com/indic-transliteration/indic_transliteration_py/pull/95) | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/indic_transliteration_py/95?style=flat-square&label=) |
+| [RapidFuzz](https://github.com/rapidfuzz/RapidFuzz) | [#533](https://github.com/rapidfuzz/RapidFuzz/pull/533) | ![](https://img.shields.io/github/pulls/detail/state/rapidfuzz/RapidFuzz/533?style=flat-square&label=) |
 
-Open pull requests:
+### 🧰 Daily tools
 
-- [indic-transliteration/sanscript.js#89](https://github.com/indic-transliteration/sanscript.js/pull/89), [#90](https://github.com/indic-transliteration/sanscript.js/pull/90), [#91](https://github.com/indic-transliteration/sanscript.js/pull/91)
-- [indic-transliteration/indic_transliteration_py#95](https://github.com/indic-transliteration/indic_transliteration_py/pull/95)
-- [rapidfuzz/RapidFuzz#533](https://github.com/rapidfuzz/RapidFuzz/pull/533)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C-555?style=flat-square&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka">
+  <img src="https://img.shields.io/badge/Apache_Flink-E6526F?style=flat-square&logo=apacheflink&logoColor=white" alt="Flink">
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Spark">
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow">
+  <img src="https://img.shields.io/badge/Ollama-000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+</p>
 
-## Elsewhere
+### ✍️ Writing
 
-[Website](https://vaishak96.github.io) · [LinkedIn](https://www.linkedin.com/in/vaishak-d-av/) · [Medium](https://medium.com/@vaishakda9000)
+Notes on data engineering and AI on [Medium](https://medium.com/@vaishakda9000).
+
+<sub>MS Computer Science, USC · BE, UVCE Bengaluru · Off the keyboard: cricket and a good movie 🏏🎬</sub>
