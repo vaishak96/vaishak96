@@ -51,6 +51,7 @@ I build the data pipelines that feed AI systems: agentic and cache-augmented RAG
 
 | Project | Pull request | Status |
 | --- | --- | --- |
+| [Faker](https://github.com/joke2k/faker) | [#2605](https://github.com/joke2k/faker/pull/2605) | ![](https://img.shields.io/github/pulls/detail/state/joke2k/faker/2605?style=flat-square&label=) |
 | [unstructured](https://github.com/Unstructured-IO/unstructured) | [#4941](https://github.com/Unstructured-IO/unstructured/pull/4941) | ![](https://img.shields.io/github/pulls/detail/state/Unstructured-IO/unstructured/4941?style=flat-square&label=) |
 | [pipecat](https://github.com/pipecat-ai/pipecat) | [#7375](https://github.com/pipecat-ai/pipecat/pull/7375) | ![](https://img.shields.io/github/pulls/detail/state/pipecat-ai/pipecat/7375?style=flat-square&label=) |
 | [sanscript.js](https://github.com/indic-transliteration/sanscript.js) | [#89](https://github.com/indic-transliteration/sanscript.js/pull/89) | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/89?style=flat-square&label=) |
