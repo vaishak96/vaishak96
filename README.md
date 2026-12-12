@@ -12,6 +12,7 @@ I build data pipelines that feed AI systems: agentic and cache-augmented RAG on 
 | --- | --- |
 | [**trine**](https://vaishak96.github.io/trine/) | A local-first personal agent for health, wealth and skills. Logs sleep, spending and practice in one SQLite file, finds the links in plain Python, and nudges one small next step. |
 | [**pagetriage**](https://vaishak96.github.io/pagetriage/) | Per-page PDF triage: tells born-digital pages from scans and broken text layers before you pick an extraction path. |
+| [**unglyph**](https://vaishak96.github.io/unglyph/) | Turns garbage text from legacy-font Indian PDFs back into real Unicode: Kannada (Nudi, Baraha), Hindi (Kruti Dev 010), Tamil (Bamini). Converts only the runs set in a legacy font. |
 
 ## Contributing
 
