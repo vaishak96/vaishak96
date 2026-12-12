@@ -14,26 +14,35 @@ I build the data pipelines that feed AI systems: agentic and cache-augmented RAG
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://vaishak96.github.io/trine/">trine</a></h4>
-      A local-first personal agent for <b>health, wealth and skills</b>. Logs live in one SQLite file on your device; patterns are computed in plain Python and a local LLM writes one small next step.
+      A local-first personal agent for <b>health, wealth and skills</b>. Chat on any local or hosted model; it logs, remembers, sets reminders, drafts email and calls <b>MCP</b> tools, asking before every write. Data stays in one SQLite file on your device.
       <br><br>
       <a href="https://vaishak96.github.io/trine/">Landing page</a> · <a href="https://github.com/vaishak96/trine">Code</a>
-      <br><sub>Python · Ollama · local web dashboard</sub>
+      <br><sub>Python · Ollama · MCP · local web app</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://vaishak96.github.io/pagetriage/">pagetriage</a></h4>
       <b>Per-page PDF triage.</b> Says whether each page is real text, a scan, a mix or a junk text layer, and which extractor to use, before you pay for OCR.
       <br><br>
       <a href="https://vaishak96.github.io/pagetriage/">Landing page</a> · <a href="https://github.com/vaishak96/pagetriage">Code</a>
       <br><sub>Python · PDFium · no ML, CPU only</sub>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://vaishak96.github.io/unglyph/">unglyph</a></h4>
       Turns garbage text from <b>legacy-font Indian PDFs</b> back into real Unicode: Kannada (Nudi, Baraha), Hindi (Kruti Dev 010), Tamil (Bamini).
       <br><br>
       <a href="https://vaishak96.github.io/unglyph/">Landing page</a> · <a href="https://github.com/vaishak96/unglyph">Code</a>
       <br><sub>Python · Indic scripts · Unicode</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/vaishak96/nodpost">nodpost</a></h4>
+      <b>You nod, it posts.</b> Drafts X and LinkedIn posts in your voice, runs guardrail checks (private names, unsupported claims, duplicates), and waits for your approval. You press Post; no growth hacks.
+      <br><br>
+      <a href="https://github.com/vaishak96/nodpost">Code</a>
+      <br><sub>Python · human-in-the-loop · local LLM</sub>
     </td>
   </tr>
 </table>
