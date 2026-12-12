@@ -2,6 +2,8 @@
 
 **Data engineer at USC Viterbi. Pipelines by day, open source by night.**
 
+🌐 **[vaishak96.github.io](https://vaishak96.github.io)**: my site, with projects, writing and experience.
+
 I build data pipelines that feed AI systems: agentic and cache-augmented RAG on Kafka, Flink, Spark and Airflow. After hours I build small, well-tested open-source tools.
 
 ## Building
