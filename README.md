@@ -14,6 +14,15 @@ I build the data pipelines that feed AI systems: agentic and cache-augmented RAG
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://vaishak96.github.io/barnraise/">barnraise</a></h4>
+      Pools the computers on your network into <b>one OpenAI-compatible endpoint</b> for local models. The owner decides who uses it and how much; each machine chooses what it shares, and the pool suggests where to load a model that keeps people waiting.
+      <br><br>
+      <a href="https://vaishak96.github.io/barnraise/">Landing page</a> · <a href="https://github.com/vaishak96/barnraise">Code</a>
+      <br><sub>Rust · axum · rustls · SQLite · Ollama</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://vaishak96.github.io/trine/">trine</a></h4>
       A local-first personal agent for <b>health, wealth and skills</b>. Chat on any local or hosted model; it logs, remembers, sets reminders, drafts email and calls <b>MCP</b> tools, asking before every write. Data stays in one SQLite file on your device.
@@ -64,6 +73,7 @@ I build the data pipelines that feed AI systems: agentic and cache-augmented RAG
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/C-555?style=flat-square&logo=c&logoColor=white" alt="C">
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
