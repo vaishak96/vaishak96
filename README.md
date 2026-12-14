@@ -10,7 +10,7 @@
 
 I build the data pipelines that feed AI systems: agentic and cache-augmented RAG on Kafka, Flink, Spark and Airflow. After hours I build small, well-tested open-source tools for **documents** and **personal agents**.
 
-### 🛠️ Projects
+### Projects
 
 <table>
   <tr>
@@ -56,20 +56,20 @@ I build the data pipelines that feed AI systems: agentic and cache-augmented RAG
   </tr>
 </table>
 
-### 🤝 Open-source contributions
+### Open-source contributions
 
-| Project | Pull request | Status |
-| --- | --- | --- |
-| [Faker](https://github.com/joke2k/faker) | [#2605](https://github.com/joke2k/faker/pull/2605) | ![](https://img.shields.io/github/pulls/detail/state/joke2k/faker/2605?style=flat-square&label=) |
-| [unstructured](https://github.com/Unstructured-IO/unstructured) | [#4941](https://github.com/Unstructured-IO/unstructured/pull/4941) | ![](https://img.shields.io/github/pulls/detail/state/Unstructured-IO/unstructured/4941?style=flat-square&label=) |
-| [pipecat](https://github.com/pipecat-ai/pipecat) | [#7375](https://github.com/pipecat-ai/pipecat/pull/7375) | ![](https://img.shields.io/github/pulls/detail/state/pipecat-ai/pipecat/7375?style=flat-square&label=) |
-| [sanscript.js](https://github.com/indic-transliteration/sanscript.js) | [#89](https://github.com/indic-transliteration/sanscript.js/pull/89) | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/89?style=flat-square&label=) |
-| [sanscript.js](https://github.com/indic-transliteration/sanscript.js) | [#90](https://github.com/indic-transliteration/sanscript.js/pull/90) | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/90?style=flat-square&label=) |
-| [sanscript.js](https://github.com/indic-transliteration/sanscript.js) | [#91](https://github.com/indic-transliteration/sanscript.js/pull/91) | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/91?style=flat-square&label=) |
-| [indic_transliteration_py](https://github.com/indic-transliteration/indic_transliteration_py) | [#95](https://github.com/indic-transliteration/indic_transliteration_py/pull/95) | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/indic_transliteration_py/95?style=flat-square&label=) |
-| [RapidFuzz](https://github.com/rapidfuzz/RapidFuzz) | [#533](https://github.com/rapidfuzz/RapidFuzz/pull/533) | ![](https://img.shields.io/github/pulls/detail/state/rapidfuzz/RapidFuzz/533?style=flat-square&label=) |
+| Project | Pull request | What it does | Status |
+| --- | --- | --- | --- |
+| [RapidFuzz](https://github.com/rapidfuzz/RapidFuzz) | [#533](https://github.com/rapidfuzz/RapidFuzz/pull/533) | Rejects a negative `limit` in `process.extract` | ![](https://img.shields.io/github/pulls/detail/state/rapidfuzz/RapidFuzz/533?style=flat-square&label=) |
+| [sanscript.js](https://github.com/indic-transliteration/sanscript.js) | [#89](https://github.com/indic-transliteration/sanscript.js/pull/89) | Tamil: shared letters read as the first sound (க = ka, not gha) | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/89?style=flat-square&label=) |
+| [sanscript.js](https://github.com/indic-transliteration/sanscript.js) | [#90](https://github.com/indic-transliteration/sanscript.js/pull/90) | Tamil superscripted: keeps the voiced or aspirate digit before the ṛ mark | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/90?style=flat-square&label=) |
+| [sanscript.js](https://github.com/indic-transliteration/sanscript.js) | [#91](https://github.com/indic-transliteration/sanscript.js/pull/91) | Runs the shared test cases and fixes Gurmukhi addak | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/91?style=flat-square&label=) |
+| [indic_transliteration_py](https://github.com/indic-transliteration/indic_transliteration_py) | [#95](https://github.com/indic-transliteration/indic_transliteration_py/pull/95) | Tamil source: shared letters resolve to the first sound | ![](https://img.shields.io/github/pulls/detail/state/indic-transliteration/indic_transliteration_py/95?style=flat-square&label=) |
+| [Faker](https://github.com/joke2k/faker) | [#2605](https://github.com/joke2k/faker/pull/2605) | `pl_PL` VAT IDs get a valid NIP check digit | ![](https://img.shields.io/github/pulls/detail/state/joke2k/faker/2605?style=flat-square&label=) |
+| [unstructured](https://github.com/Unstructured-IO/unstructured) | [#4941](https://github.com/Unstructured-IO/unstructured/pull/4941) | File-type detection falls through on a truncated or corrupt CFB file | ![](https://img.shields.io/github/pulls/detail/state/Unstructured-IO/unstructured/4941?style=flat-square&label=) |
+| [pipecat](https://github.com/pipecat-ai/pipecat) | [#7375](https://github.com/pipecat-ai/pipecat/pull/7375) | Empty tool-call arguments are treated as no arguments | ![](https://img.shields.io/github/pulls/detail/state/pipecat-ai/pipecat/7375?style=flat-square&label=) |
 
-### 🧰 Daily tools
+### Daily tools
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -84,7 +84,7 @@ I build the data pipelines that feed AI systems: agentic and cache-augmented RAG
   <img src="https://img.shields.io/badge/Ollama-000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
 </p>
 
-### ✍️ Writing
+### Writing
 
 Notes on data engineering and AI on [Medium](https://medium.com/@vaishakda9000).
 
