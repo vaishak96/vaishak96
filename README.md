@@ -10,6 +10,10 @@
 
 I build the data pipelines that feed AI systems: agentic and cache-augmented RAG on Kafka, Flink, Spark and Airflow. After hours I build small, well-tested open-source tools for **documents** and **personal agents**.
 
+### Publications
+
+- **Same Weights, Different Answers: Two-Objective Evaluation of Accuracy and Format Constraints in a Deployed Document Reader.** Accepted at [MultiRobust](https://robust-ai-2027.github.io/aaai27_workshop/), the AAAI-27 Workshop on Multi-Objective and Multi-Task Optimization for Robust AI (W38), Montréal, 23 February 2027.
+
 ### Projects
 
 <table>
